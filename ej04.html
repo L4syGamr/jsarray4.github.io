@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Ejercicio 4 - Impares y suma</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body><h1>Ejercicio 4 - Impares y suma</h1>
+<main><h3>Array [15,8,23,42,7,99,14,33,50,61]</h3>
+<button type="send" onclick="Myfunction()">Enviar </button>
+<div class="output" id="resultado"></div></main>
+<script>
+const arr=[15,8,23,42,7,99,14,33,50,61];
+function Myfunction(){
+let texto="Valores impares:\n",suma=0;
+for(let i=0;i<arr.length;i++){if(arr[i]%2!==0){texto+=`Índice ${i}: ${arr[i]}\n`;suma+=arr[i];}}
+texto+=`\nSuma total de impares: ${suma}`;
+document.getElementById("resultado").textContent=texto;
+}
+</script></body></html>
